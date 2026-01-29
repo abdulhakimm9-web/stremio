@@ -1,0 +1,647 @@
+{
+  "services": [
+    {
+      "id": "realdebrid",
+      "enabled": true,
+      "credentials": {
+        "apiKey": "YCTNPQUIP4XG52HX4HRHVN5XSKXBEH4A4WPCY6U7EKXEIDOES56Q"
+      }
+    },
+    {
+      "id": "alldebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "premiumize",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "debridlink",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "torbox",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "stremio_nntp",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "nzbdav",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "altmount",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "offcloud",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "putio",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "easynews",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "easydebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "debrider",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "pikpak",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "seedr",
+      "enabled": false,
+      "credentials": {}
+    }
+  ],
+  "presets": [
+    {
+      "type": "torrentio",
+      "instanceId": "5c6",
+      "enabled": true,
+      "options": {
+        "name": "Torrentio",
+        "timeout": 15000,
+        "resources": [
+          "stream",
+          "catalog",
+          "meta"
+        ],
+        "providers": [],
+        "useMultipleInstances": false
+      }
+    },
+    {
+      "type": "seadex",
+      "instanceId": "a45",
+      "enabled": true,
+      "options": {
+        "name": "SeaDex",
+        "timeout": 15000,
+        "mediaTypes": [
+          "anime"
+        ]
+      }
+    },
+    {
+      "type": "animetosho",
+      "instanceId": "f54",
+      "enabled": true,
+      "options": {
+        "name": "AnimeTosho",
+        "timeout": 15000,
+        "mediaTypes": [],
+        "useMultipleInstances": false
+      }
+    },
+    {
+      "type": "comet",
+      "instanceId": "9db",
+      "enabled": true,
+      "options": {
+        "name": "Comet",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "includeP2P": false,
+        "removeTrash": true,
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "jackettio",
+      "instanceId": "654",
+      "enabled": true,
+      "options": {
+        "name": "Jackettio",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "torrent-galaxy",
+      "instanceId": "797",
+      "enabled": true,
+      "options": {
+        "name": "TorrentGalaxy",
+        "timeout": 15000,
+        "mediaTypes": [],
+        "useMultipleInstances": false
+      }
+    },
+    {
+      "type": "torrents-db",
+      "instanceId": "9df",
+      "enabled": true,
+      "options": {
+        "name": "TorrentsDB",
+        "timeout": 15000,
+        "resources": [
+          "stream",
+          "catalog",
+          "meta"
+        ],
+        "mediaTypes": [],
+        "providers": [
+          "yts",
+          "1337x",
+          "torrentcsv",
+          "1lou",
+          "nyaa",
+          "sktorrent",
+          "1tamilblasters",
+          "limetorrent",
+          "1tamilmv",
+          "rargb",
+          "knaben",
+          "thepiratebay",
+          "kickasstorrents",
+          "animetosho",
+          "extremlymtorrents",
+          "yggtorrent",
+          "tokyotosho",
+          "rutor",
+          "rutracker",
+          "torrent9",
+          "ilcorsaronero",
+          "manual"
+        ],
+        "includeP2P": false,
+        "useMultipleInstances": false
+      }
+    },
+    {
+      "type": "stremthruTorz",
+      "instanceId": "ce2",
+      "enabled": true,
+      "options": {
+        "name": "StremThru Torz",
+        "timeout": 15000,
+        "resources": [
+          "stream"
+        ],
+        "mediaTypes": [],
+        "includeP2P": false,
+        "useMultipleInstances": false
+      }
+    },
+    {
+      "type": "streaming-catalogs",
+      "instanceId": "d02",
+      "enabled": true,
+      "options": {
+        "name": "Streaming Catalogs",
+        "timeout": 15000,
+        "resources": [
+          "catalog"
+        ],
+        "catalogs": [
+          "nfx",
+          "hbm",
+          "dnp",
+          "amp",
+          "atp"
+        ]
+      }
+    },
+    {
+      "type": "opensubtitles",
+      "instanceId": "014",
+      "enabled": true,
+      "options": {
+        "name": "OpenSubtitles",
+        "timeout": 15000,
+        "resources": [
+          "subtitles"
+        ]
+      }
+    },
+    {
+      "type": "opensubtitles-v3-plus",
+      "instanceId": "d7c",
+      "enabled": true,
+      "options": {
+        "name": "OpenSubtitles V3+",
+        "timeout": 15000,
+        "resources": [
+          "subtitles"
+        ],
+        "language": [
+          "en",
+          "ar"
+        ],
+        "sources": "all",
+        "includeAiTranslated": true,
+        "movieHashPlusAutoAdjustment": false
+      }
+    },
+    {
+      "type": "aiosubtitle",
+      "instanceId": "b28",
+      "enabled": true,
+      "options": {
+        "name": "AIOSubtitle",
+        "timeout": 15000,
+        "resources": [
+          "subtitles"
+        ],
+        "languages": [
+          "arabic",
+          "english"
+        ],
+        "microsoftTranslatorRegion": "global"
+      }
+    },
+    {
+      "type": "subhero",
+      "instanceId": "fcb",
+      "enabled": true,
+      "options": {
+        "name": "SubHero",
+        "timeout": 15000,
+        "resources": [
+          "subtitles"
+        ],
+        "languages": [
+          "ar",
+          "en"
+        ]
+      }
+    }
+  ],
+  "formatter": {
+    "id": "gdrive",
+    "definition": {
+      "name": "{stream.resolution::exists[\"{stream.resolution::replace('2160p','4K')}\"||\"NA\"]}{service.cached::isfalse[\" Download\"||\"\"]}",
+      "description": "{stream.seasonEpisode::exists[\"{stream.seasonEpisode::join('')}{tools.newLine}\"||\"\"]}{service.shortName}{service.cached::isfalse[\" | ⬇️ {stream.seeders}\"||\"\"]}{stream.size::>0[\" | {stream.size::bytes}\"||\"\"]}{tools.newLine}{stream.languages::exists[\"{stream.languages::join(', ')}\"||\"Language Unknown\"]}{tools.newLine}{stream.resolution::=2160p::or::stream.resolution::=4K[\"★★★\"||\"\"]}{stream.resolution::=1080p[\"★★\"||\"\"]}{stream.resolution::=720p[\"★\"||\"\"]}{stream.resolution::=2160p::or::stream.resolution::=4K::or::stream.resolution::=1080p::or::stream.resolution::=720p[\"\"||\"★\"]}{stream.quality::=WEB-DL::or::stream.quality::=BluRay::or::stream.quality::~REMUX[\"★\"||\"\"]}{stream.uLanguageCodes::~EN::or::stream.languageCodes::~EN[\"★\"||\"\"]}"
+    }
+  },
+  "preferredQualities": [
+    "BluRay REMUX",
+    "BluRay",
+    "WEB-DL",
+    "WEBRip",
+    "HDRip",
+    "HC HD-Rip",
+    "DVDRip",
+    "HDTV",
+    "CAM",
+    "TS",
+    "TC",
+    "SCR",
+    "Unknown"
+  ],
+  "preferredResolutions": [
+    "2160p",
+    "1440p",
+    "1080p",
+    "720p"
+  ],
+  "excludedQualities": [
+    "CAM",
+    "SCR",
+    "TS",
+    "TC",
+    "Unknown"
+  ],
+  "excludedVisualTags": [
+    "3D"
+  ],
+  "sortCriteria": {
+    "global": [
+      {
+        "key": "library",
+        "direction": "desc"
+      },
+      {
+        "key": "cached",
+        "direction": "desc"
+      },
+      {
+        "key": "resolution",
+        "direction": "desc"
+      },
+      {
+        "key": "size",
+        "direction": "desc"
+      },
+      {
+        "key": "regexPatterns",
+        "direction": "desc"
+      },
+      {
+        "key": "streamType",
+        "direction": "desc"
+      },
+      {
+        "key": "visualTag",
+        "direction": "desc"
+      },
+      {
+        "key": "audioTag",
+        "direction": "desc"
+      },
+      {
+        "key": "audioChannel",
+        "direction": "desc"
+      },
+      {
+        "key": "encode",
+        "direction": "desc"
+      },
+      {
+        "key": "language",
+        "direction": "desc"
+      }
+    ]
+  },
+  "posterService": "rpdb",
+  "deduplicator": {
+    "enabled": true,
+    "keys": [
+      "filename",
+      "infoHash"
+    ],
+    "multiGroupBehaviour": "aggressive",
+    "cached": "single_result",
+    "uncached": "per_service",
+    "p2p": "single_result",
+    "excludeAddons": []
+  },
+  "proxy": {
+    "id": "mediaflow",
+    "proxiedServices": [],
+    "proxiedAddons": []
+  },
+  "tmdbAccessToken": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZWFhZDRmNGI3N2VlNjM0MjU5NDIzNGZkMDQ4YjU0OCIsIm5iZiI6MTc2OTcxMjM1Ni42OCwic3ViIjoiNjk3YmFhZTQxMjdjZmVmNjY2N2Y3NzcyIiwic2NvcGVzIjpbImFwaV9yZWFkIl0sInZlcnNpb24iOjF9.xxE3dl2OR1y5zmAG2eJFzR0ZV_8ar85ioSAE3Aiax2s",
+  "tmdbApiKey": "deaad4f4b77ee6342594234fd048b548",
+  "tvdbApiKey": "d5a38812-2774-48b5-895d-2d0b6add8f2f",
+  "excludeUncachedFromAddons": [],
+  "excludeUncachedFromServices": [],
+  "excludeUncachedFromStreamTypes": [],
+  "excludeCachedFromAddons": [],
+  "excludeCachedFromServices": [],
+  "excludeCachedFromStreamTypes": [],
+  "preferredEncodes": [],
+  "preferredStreamTypes": [],
+  "preferredVisualTags": [],
+  "preferredAudioTags": [],
+  "requiredResolutions": [
+    "2160p",
+    "1440p",
+    "1080p",
+    "720p"
+  ],
+  "excludedResolutions": [],
+  "includedResolutions": [],
+  "catalogModifications": [
+    {
+      "id": "5c64414.torrentio-realdebrid",
+      "name": "RealDebrid",
+      "type": "other",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Torrentio"
+    },
+    {
+      "id": "9df4414.torrentsdb-realdebrid",
+      "name": "RealDebrid",
+      "type": "other",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "TorrentsDB"
+    },
+    {
+      "id": "d02e3b0.nfx",
+      "name": "Netflix",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.nfx",
+      "name": "Netflix",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.hbm",
+      "name": "HBO Max",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.hbm",
+      "name": "HBO Max",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.dnp",
+      "name": "Disney+",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.dnp",
+      "name": "Disney+",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.amp",
+      "name": "Prime Video",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.amp",
+      "name": "Prime Video",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.atp",
+      "name": "Apple TV+",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.atp",
+      "name": "Apple TV+",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.netflix-top10-global",
+      "name": "Netflix Top 10 Movies (Global)",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    },
+    {
+      "id": "d02e3b0.netflix-top10-global",
+      "name": "Netflix Top 10 Shows (Global)",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "Streaming Catalogs"
+    }
+  ],
+  "requiredQualities": [],
+  "includedQualities": [],
+  "requiredEncodes": [],
+  "excludedEncodes": [],
+  "includedEncodes": [],
+  "requiredStreamTypes": [],
+  "excludedStreamTypes": [],
+  "includedStreamTypes": [],
+  "requiredVisualTags": [],
+  "includedVisualTags": [],
+  "requiredAudioTags": [],
+  "excludedAudioTags": [],
+  "includedAudioTags": [],
+  "requiredAudioChannels": [],
+  "excludedAudioChannels": [],
+  "includedAudioChannels": [],
+  "preferredAudioChannels": [],
+  "requiredLanguages": [],
+  "excludedLanguages": [],
+  "includedLanguages": [],
+  "preferredLanguages": [],
+  "seederRangeTypes": [],
+  "ageRangeTypes": [
+    "usenet"
+  ],
+  "titleMatching": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "yearMatching": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "seasonEpisodeMatching": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "digitalReleaseFilter": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "groups": {
+    "enabled": false
+  },
+  "dynamicAddonFetching": {
+    "enabled": true
+  },
+  "autoPlay": {
+    "attributes": [
+      "resolution",
+      "quality",
+      "releaseGroup"
+    ]
+  },
+  "cacheAndPlay": {
+    "streamTypes": [
+      "usenet"
+    ]
+  },
+  "statistics": {
+    "statsToShow": [
+      "addon",
+      "filter"
+    ]
+  },
+  "hideErrorsForResources": []
+}
